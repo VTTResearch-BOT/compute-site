@@ -5,8 +5,8 @@
 ## Results
 
 - Real AWS Spot prices: eight H100 servers (p5.48xlarge) in us-east-1, September 2025 to February 2026, cost $0.56M in the cheapest zone and $1.85M in the dearest.
-- Blind test, calibrated on March to August 2025 and tested on September 2025 to February 2026 without retuning: in 21 of 23 AWS GPU markets with more than one zone, the strategy advised in advance was the cheapest of five on modelled total cost. Always buying Spot in one zone was cheapest in 19.
-- The advice was on average 0.2% from the cheapest strategy, and 3.4% at most.
+- Blind test, calibrated on March to August 2025 and tested on September 2025 to February 2026 without retuning: in 19 of 23 AWS GPU markets with more than one zone, the strategy advised in advance was the cheapest of five on modelled total cost. Always buying Spot in one zone was cheapest in 15.
+- The advice was on average 0.3% from the cheapest strategy, and 3.6% at most.
 
 ## Questions and answers
 
@@ -32,11 +32,11 @@ Yes. They are AWS Spot prices from March 2025 to February 2026, from a public re
 
 ### What is in "modelled total cost"?
 
-The price paid for the hours used, the cost of moving to On-Demand when Spot is unavailable, and an estimate for interrupted work. Interruptions are estimated from price behaviour, since AWS does not publish them hour by hour. How much your usage varies from month to month is an assumption until you send your own figures. The dollar figures for each zone are Spot prices alone.
+The price paid for the hours used, a 5% share of On-Demand capacity, the cost of running across zones, and an allowance for interrupted work. The allowance is the same for every market: each server interrupted 0.3 times a month, with two hours of the job lost each time. AWS publishes ranges by server type, and its highest is "more than 20%" a month. How much your usage varies from month to month is an assumption until you send your own figures. The dollar figures for each zone are Spot prices alone.
 
 ### Why does the advised strategy cost more than the cheapest zone?
 
-The two figures measure different things. The zone figure is the Spot price alone, read after the fact. The strategy figure adds a share of On-Demand capacity, interruptions and lost work, and it is chosen before anyone knows which zone will stay cheap. For H100 servers in us-east-1, two of the six zones went to the full On-Demand price within weeks.
+The two figures measure different things. The zone figure is the Spot price alone, read after the fact. The strategy figure adds a share of On-Demand capacity, the cost of running across zones and lost work, and it is chosen before anyone knows which zone will stay cheap. For H100 servers in us-east-1, two of the six zones went to the full On-Demand price within weeks.
 
 ### Why not always spread across zones?
 
