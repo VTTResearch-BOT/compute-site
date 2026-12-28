@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Viscous Time Technologies">
 <meta property="og:url" content="https://compute.vtt-tech.com/">
-<meta property="og:title" content="The same GPUs can cost three times as much one zone over">
+<meta property="og:title" content="GPU Compute Strategy Engine: decide how to buy before you commit">
 <meta property="og:description" content="GPU Compute Strategy Engine by Viscous Time Technologies: choose how to buy AWS GPU capacity, on cost and on budget risk.">
 <meta property="og:image" content="https://compute.vtt-tech.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -54,7 +54,7 @@ header nav{display:flex;gap:4px}header nav a{white-space:nowrap;color:var(--ink)
 .sign{color:var(--ink);font-size:16px;padding:11px 4px;white-space:nowrap}header .btn{min-height:44px;font-size:16px;padding:8px 16px;white-space:nowrap;flex:none}
 .hero{background:#DFE3FF;color:var(--ink);padding:44px 0 56px}
 .hero .hsum{margin:18px 0 0;font-size:17px}.hsum a{font-weight:600;text-underline-offset:4px}
-.hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px 64px;align-items:end}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px 64px;align-items:start}.hero h1{font-size:clamp(38px,5.2vw,68px);margin-top:4px}
 h1{font-size:clamp(36px,4.5vw,58px);color:var(--blue)}
 .hero p{color:var(--ink2);font-size:18px;margin-bottom:20px}.hero p b{color:var(--ink)}
 .acts{display:flex;flex-wrap:wrap;gap:12px}
@@ -84,12 +84,12 @@ h1{font-size:clamp(36px,4.5vw,58px);color:var(--blue)}
 <main id="main">
 <section class="hero"><div class="w">
 <div class="hgrid">
-<h1>The same GPUs can cost three times as much one zone over.</h1>
-<div><p>Eight H100 servers on AWS Spot in <span style="white-space:nowrap">us-east-1</span>, September 2025 to February 2026: <b>$0.56M</b> in the cheapest zone, <b>$1.85M</b> in the dearest. The GPU Compute Strategy Engine compares every way to buy that capacity, on cost and on risk, before you commit.</p>
+<h1>Decide how to buy before you commit</h1>
+<div><p>GPU Compute Strategy Engine is a deterministic decision-support tool for teams buying cloud GPU capacity. From each zone's price history and the cost of interruptions, it tells you whether to commit to reserved capacity, keep Spot in one zone or spread it across zones, before you lock in your budget.</p>
 <div class="acts"><a class="btn" href="#lookup">Look up your GPUs</a><a class="btn alt" href="#request">Try it on your own fleet, free</a></div><p class="hsum"><a href="assets/GPU_Compute_Strategy_Engine_Executive_Summary.pdf" target="_blank" rel="noopener">Read the executive summary</a> (PDF, 3 pages)</p></div>
 </div>
 <div class="board">
-<div class="bh"><span id="bdate"><b>A year of real Spot prices, zone by zone.</b> Drag the slider to read any day.</span><span id="bcol">8 servers, Sep to Feb</span></div>
+<div class="bh"><span id="bdate"><b>A year of real AWS Spot prices for H100 servers in us-east-1, zone by zone.</b> Drag the slider to read any day.</span><span id="bcol">8 servers, Sep to Feb</span></div>
 <div id="strips"></div>
 <div class="ax"><span></span><div><div class="mon" id="mon"></div><input class="scrub" id="scrub" type="range" min="0" max="364" value="364" aria-label="Day of the year shown"></div><span></span></div>
 <div class="key"><span><i class="r"></i>Spot price, low to high</span><span><i class="p"></i>At the full On-Demand price, $55.04 an hour</span></div>
@@ -115,8 +115,8 @@ h1{font-size:clamp(36px,4.5vw,58px);color:var(--blue)}
 @media(max-width:940px){.what .w{grid-template-columns:1fr;gap:34px}}@media(max-width:560px){.what li{grid-template-columns:1fr;gap:2px}.what .lead{font-size:18px}}
 </style>
 <section id="what" class="what"><div class="w">
-<div><h2>Decide how to buy before you commit</h2>
-<p class="lead">GPU Compute Strategy Engine is a deterministic decision-support tool for teams buying cloud GPU capacity. From each zone's price history and the cost of interruptions, it tells you whether to commit to reserved capacity, keep Spot in one zone or spread it across zones, before you lock in your budget.</p>
+<div><h2>The same GPUs can cost three times as much one zone over</h2>
+<p class="lead">Eight H100 servers on AWS Spot in <span style="white-space:nowrap">us-east-1</span>, September 2025 to February 2026: <b>$0.56M</b> in the cheapest zone, <b>$1.85M</b> in the dearest. Nobody knows in advance which zone will stay cheap, so the way you buy matters as much as the price you see today.</p>
 <ul>
 <li><b>19 of 23</b><span>AWS markets where the strategy advised in advance was the cheapest of the five compared</span></li>
 <li><b>Repeatable</b><span>The same inputs always give the same answer, with no black-box AI forecast</span></li>
