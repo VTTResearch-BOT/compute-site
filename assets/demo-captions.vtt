@@ -1,0 +1,74 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:06.070
+The same GPU server can cost three times as much, one zone over.
+
+00:00:06.120 --> 00:00:12.870
+On AWS Spot, eight H100 servers cost $560,000 in one zone
+
+00:00:12.920 --> 00:00:17.930
+and $1.85 million in another, over the same six months.
+
+00:00:17.980 --> 00:00:21.370
+And nobody knows in advance which zone will stay cheap.
+
+00:00:21.420 --> 00:00:22.970
+So how should you buy?
+
+00:00:23.020 --> 00:00:28.290
+Spot in one zone, spread across several, or reserved capacity?
+
+00:00:28.340 --> 00:00:31.490
+This is the GPU Compute Strategy Engine.
+
+00:00:31.540 --> 00:00:36.930
+It runs every strategy through a full year of real prices, adds the cost of interruptions,
+
+00:00:36.980 --> 00:00:42.150
+and shows you what each one is likely to cost and the chance of going over your budget.
+
+00:00:42.200 --> 00:00:43.990
+Trying it takes minutes.
+
+00:00:44.040 --> 00:00:47.510
+Sign in with your key, choose your GPU and region,
+
+00:00:47.560 --> 00:00:51.590
+enter how many GPUs you need, for how long, and your budget.
+
+00:00:51.640 --> 00:00:54.530
+Then run the analysis.
+
+00:00:54.580 --> 00:00:58.610
+You see the advised strategy and what every alternative would cost.
+
+00:00:58.660 --> 00:01:02.450
+You see how the risk of overspending falls as the budget grows,
+
+00:01:02.500 --> 00:01:05.810
+and what each zone really charged, month by month.
+
+00:01:05.860 --> 00:01:09.770
+Then download the report, ready for your finance team.
+
+00:01:09.820 --> 00:01:11.450
+Is the advice any good?
+
+00:01:11.500 --> 00:01:17.610
+We calibrated the engine on six months of prices and tested it on the next six, without retuning.
+
+00:01:17.660 --> 00:01:23.230
+In 19 of 23 markets, it picked the cheapest strategy in advance.
+
+00:01:23.280 --> 00:01:29.190
+There is no black-box forecast, nothing to install, and no access to your cloud account.
+
+00:01:29.240 --> 00:01:33.430
+GPU Compute Strategy Engine by Viscous Time Technologies.
+
+00:01:33.480 --> 00:01:35.830
+Know how to buy before you commit.
+
+00:01:35.880 --> 00:01:41.300
+Request your free 14-day trial at compute.vtt-tech.com.
+
