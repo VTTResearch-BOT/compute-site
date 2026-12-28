@@ -53,6 +53,7 @@ header .w{display:flex;align-items:center;gap:22px;min-height:66px}
 header nav{display:flex;gap:4px}header nav a{white-space:nowrap;color:var(--ink);text-decoration:none;padding:11px 10px;font-size:16px}header nav a:hover{text-decoration:underline;text-underline-offset:5px}
 .sign{color:var(--ink);font-size:16px;padding:11px 4px;white-space:nowrap}header .btn{min-height:44px;font-size:16px;padding:8px 16px;white-space:nowrap;flex:none}
 .hero{background:#DFE3FF;color:var(--ink);padding:44px 0 56px}
+.hero .hsum{margin:18px 0 0;font-size:17px}.hsum a{font-weight:600;text-underline-offset:4px}
 .hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px 64px;align-items:end}
 h1{font-size:clamp(36px,4.5vw,58px);color:var(--blue)}
 .hero p{color:var(--ink2);font-size:18px;margin-bottom:20px}.hero p b{color:var(--ink)}
@@ -85,7 +86,7 @@ h1{font-size:clamp(36px,4.5vw,58px);color:var(--blue)}
 <div class="hgrid">
 <h1>The same GPUs can cost three times as much one zone over.</h1>
 <div><p>Eight H100 servers on AWS Spot in <span style="white-space:nowrap">us-east-1</span>, September 2025 to February 2026: <b>$0.56M</b> in the cheapest zone, <b>$1.85M</b> in the dearest. The GPU Compute Strategy Engine compares every way to buy that capacity, on cost and on risk, before you commit.</p>
-<div class="acts"><a class="btn" href="#lookup">Look up your GPUs</a><a class="btn alt" href="#request">Try it on your own fleet, free</a></div></div>
+<div class="acts"><a class="btn" href="#lookup">Look up your GPUs</a><a class="btn alt" href="#request">Try it on your own fleet, free</a></div><p class="hsum"><a href="assets/GPU_Compute_Strategy_Engine_Executive_Summary.pdf" target="_blank" rel="noopener">Read the executive summary</a> (PDF, 3 pages)</p></div>
 </div>
 <div class="board">
 <div class="bh"><span id="bdate"><b>A year of real Spot prices, zone by zone.</b> Drag the slider to read any day.</span><span id="bcol">8 servers, Sep to Feb</span></div>
@@ -96,12 +97,12 @@ h1{font-size:clamp(36px,4.5vw,58px);color:var(--blue)}
 </div></section>
 
 <style>
-.vid{padding:72px 0}.vid .w{max-width:1140px}.vid video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#fff;border:1px solid var(--line);margin-top:28px}.vid .small{margin:12px 0 0}
+.vid{padding:72px 0}.vid .w{max-width:1140px}.vid video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#fff;border:1px solid var(--line);margin-top:0}.vid .intro{margin:14px 0 28px}
 </style>
 <section id="demo" class="vid"><div class="w">
-<h2>See it work in under two minutes</h2>
+<h2>See how the GPU Compute Strategy Engine works</h2>
+<p class="intro">From a simple description of your fleet to an advised strategy, its cost and its budget risk, with a report ready for your finance team.</p>
 <video controls preload="none" playsinline poster="assets/demo-poster.jpg" width="1920" height="1080" aria-label="Demo video of the GPU Compute Strategy Engine"><source src="assets/GPU_Compute_Strategy_Engine_Demo.mp4" type="video/mp4"><track kind="captions" src="assets/demo-captions.vtt" srclang="en" label="English"></video>
-<p class="small">1 minute 44, with sound. Captions are available in the player. The waiting time in the trial is shortened: an analysis usually takes well under a minute.</p>
 </div></section>
 
 <style>
