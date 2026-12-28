@@ -58,6 +58,10 @@ No. Prices and capacity change. The engine shows how the strategies compare and 
 
 Write to info.compute@vtt-tech.com with your fleet and we will send you the current options. The 14-day trial is free.
 
+## Demo video
+
+- https://compute.vtt-tech.com/#demo (1 minute 44, English captions)
+
 ## Contact
 
 - info.compute@vtt-tech.com
