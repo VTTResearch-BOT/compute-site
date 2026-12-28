@@ -20,7 +20,11 @@ No. You keep buying from AWS. The engine gives you an independent comparison of 
 
 ### Which clouds and GPUs are covered?
 
-AWS today, in us-east-1, us-west-2 and eu-west-1: H100, A100, L40S, L4, A10G, V100 and T4 servers. If you need another region or cloud, tell us in the request.
+AWS today, in us-east-1, us-west-2 and eu-west-1: H100, A100, L40S, L4, A10G, V100 and T4 servers. If you need another region or GPU, tell us in the request.
+
+### Does it work with Microsoft Azure or Google Cloud?
+
+Today the engine covers AWS. Azure and Google Cloud are next. Each will be added after the same blind test on past prices that AWS went through. Tell us which provider you use when you request your trial.
 
 ### Do you need access to our AWS account?
 
