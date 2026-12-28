@@ -24,7 +24,7 @@ AWS today, in us-east-1, us-west-2 and eu-west-1: H100, A100, L40S, L4, A10G, V1
 
 ### Do you need access to our AWS account?
 
-No. The review works from an outline of your fleet and, if you have it, a file with your GPU hours per month.
+No. You type in an outline of your fleet. For a written review you can also send a file with your GPU hours per month.
 
 ### Are the prices on this page real?
 
@@ -42,13 +42,21 @@ The two figures measure different things. The zone figure is the Spot price alon
 
 In most of the markets tested the zones moved closely together, so spreading added cost and saved little. It paid off clearly where zones behaved differently, such as H100 servers in us-east-1. Telling the two apart is the engine's job.
 
+### Can't we just ask an AI assistant, or use the free AWS tools?
+
+Use them too. AWS shows today's Spot prices, how often servers are interrupted and where capacity looks good now. An AI assistant can explain the options. This engine does the calculation: every strategy over a full year of hourly prices, with a chance of overspending for each, giving the same answer every time. It was calibrated on one period and tested on a later one without retuning.
+
+### Are Capacity Blocks or other GPU clouds compared?
+
+Not today. The comparison covers AWS On-Demand, Spot and reserved capacity. If you are also weighing Capacity Blocks or another GPU cloud, tell us in your request.
+
 ### Do past results guarantee future savings?
 
-No. Prices and capacity change. The review shows how the strategies compare and how sure the engine is, and the decision stays with you.
+No. Prices and capacity change. The engine shows how the strategies compare and how likely each is to go over budget, and the decision stays with you.
 
 ### What does it cost?
 
-Write to info.compute@vtt-tech.com with your fleet and we will send you the current options.
+Write to info.compute@vtt-tech.com with your fleet and we will send you the current options. The 14-day trial is free.
 
 ## Contact
 
