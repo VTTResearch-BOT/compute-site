@@ -5,8 +5,11 @@
 ## Results
 
 - Real AWS Spot prices: eight H100 servers (p5.48xlarge) in us-east-1, September 2025 to February 2026, cost $0.56M in the cheapest zone and $1.85M in the dearest.
-- Blind test, calibrated on March to August 2025 and tested on September 2025 to February 2026 without retuning: in 19 of 23 AWS GPU markets with more than one zone, the strategy advised in advance was the cheapest of five on modelled total cost. Always buying Spot in one zone was cheapest in 15.
+- First blind test, calibrated on March to August 2025 and tested on September 2025 to February 2026 without retuning: in 19 of 23 AWS GPU markets with more than one zone, the strategy advised in advance was the cheapest of five on modelled total cost. Always buying Spot in one zone was cheapest in 15.
 - The advice was on average 0.3% from the cheapest strategy, and 3.6% at most.
+- Second blind test, calibrated on September 2025 to February 2026 and tested on July to November 2026 without retuning: the advice was the cheapest of five in 18 of 23 markets, on average 1.6% from the cheapest strategy, and 9.6% at most.
+- Eight servers in each of the 23 markets, both tests together (11 months): $5.72M with the advice, $6.62M for always buying in one zone, $13.07M On-Demand. Saved against one zone: $657k in the first test and $248k in the second.
+- Of that, eight H100 servers in us-east-1: $467k in September 2025 to February 2026, and $42k in July to November 2026.
 
 ## Questions and answers
 
@@ -32,7 +35,7 @@ No. You type in an outline of your fleet. For a written review you can also send
 
 ### Are the prices on this page real?
 
-Yes. They are AWS Spot prices from March 2025 to February 2026, from a public research archive. On-Demand and reserved prices are AWS list prices, copied on 19 December 2026 and checked against AWS every week. AWS lists no 1-year reserved price for H100 servers, and no reserved price for V100 servers, so those are estimates.
+Yes. They are AWS Spot prices from a public research archive: March 2025 to February 2026 for the charts and the first test, and July to November 2026 for the second test. The archive has no prices for March to June 2026, so those months are not used. On-Demand and reserved prices are AWS list prices, copied on 19 December 2026 and checked against AWS every week. AWS lists no 1-year reserved price for H100 servers, and no reserved price for V100 servers, so those are estimates.
 
 ### What is in "modelled total cost"?
 
